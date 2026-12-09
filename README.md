@@ -64,7 +64,7 @@ Rafli-UMKM-Store/
 - Muat ulang halaman untuk memeriksa penyimpanan localStorage.
 
 ## Publikasi
-- **Link website:** (isi setelah GitHub Pages aktif)
+- **Link website:** https://github.com/rafliudin49-cmd/projek-UMKM-uas
 - **Link video tutorial:** https://youtu.be/ROiRgSNMRDw
 
 ## Screenshot
